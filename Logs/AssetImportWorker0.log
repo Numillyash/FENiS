@@ -171,3 +171,4 @@ Received Import Request.
 Start importing Assets/Textures using Guid(4c8f12e4b24c41146bd4301df49f8c3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd2c1c7df0b48a074e07f4a58cf1f7546') in 0.002942 seconds 
   Import took 0.005365 seconds .
 
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
